@@ -15,14 +15,20 @@ home-credit-dashboard/
 │── .gitignore            # Ignore unnecessary files
 └── application_train.csv # Dataset (download from Kaggle)
 
-# Streamlit Dashboard
+---
 
-This is my Streamlit Dashboard project.
+## 🚀 Live Demo
 
-# Streamlit Dashboard
+You can access the live Streamlit app here:
 
-This is my Streamlit Dashboard project.
+[![Open Streamlit App](https://img.shields.io/badge/Open%20App-Click%20Here-blue?style=for-the-badge&logo=streamlit)](https://guguloththarunapp.streamlit.app/)
 
-🔗 **Live Demo:**  
-[Click here to open the app](https://guguloththarunapp.streamlit.app/)
+---
 
+## 🛠 How to Run Locally
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/tharun7781/Streamlit_Dashboard.git
+cd Streamlit_Dashboard
