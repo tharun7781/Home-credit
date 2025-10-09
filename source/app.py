@@ -23,7 +23,8 @@ def get_data():
     return load_and_preprocess("application_train.csv")
 
 try:
-    df_raw = pd.read_csv("application_train.csv")
+    
+    df_raw = pd.read_csv("source/application_train.csv")
     df = get_data()
 except FileNotFoundError:
     st.error("Data file 'application_train.csv' not found. Please upload it to the same directory as this script.")
