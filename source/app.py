@@ -20,14 +20,14 @@ st.set_page_config(
 def get_data():
     """Loads and preprocesses the data using the provided function."""
     # NOTE: The application_train.csv file must be in the same directory.
-    return load_and_preprocess("application_train.csv")
+    return load_and_preprocess("source/application_train.csv")
 
 try:
     
     df_raw = pd.read_csv("source/application_train.csv")
     df = get_data()
 except FileNotFoundError:
-    st.error("Data file 'application_train.csv' not found. Please upload it to the same directory as this script.")
+    st.error("Data file 'source/application_train.csv' not found. Please upload it to the same directory as this script.")
     st.stop()
 except Exception as e:
     st.error(f"An error occurred during data loading or preprocessing: {e}")
