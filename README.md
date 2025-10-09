@@ -15,9 +15,8 @@ home-credit-dashboard/
 │── .gitignore            # Ignore unnecessary files
 └── application_train.csv # Dataset (download from Kaggle)
 
-
 # Streamlit Dashboard
 
 This is my Streamlit Dashboard project.
 
-🔗 **Live Demo:** [Click here to open the app] https://guguloththarunapp.streamlit.app/
+🔗 **Live Demo:** [Click here to open the app](https://guguloththarunapp.streamlit.app/)
