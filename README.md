@@ -19,6 +19,8 @@ home-credit-dashboard/
 
 This is my Streamlit Dashboard project.
 
+copy the link and paste it in your browser
+
 🔗 **Live Demo:**  
 [Click here to open the app](https://guguloththarunapp.streamlit.app/)
 
